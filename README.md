@@ -10,6 +10,7 @@ I learn backend and frontend development by building small tools and putting the
 |---|---|---|
 | **[Subnet Visualizer](https://github.com/JxlienDEV/subnet-visualizer)** | Shows an IPv4 subnet as 32 bits you can click. Page and JSON API share the same calculation. | [Live demo](https://jxliendev.github.io/subnet-visualizer/) |
 | **[gpu-lock](https://github.com/JxlienDEV/gpu-lock)** | Lets only one program at a time use the GPU and frees itself after a crash. | |
+| **[mouse-rate](https://github.com/JxlienDEV/mouse-rate)** | Measures how often a mouse reports its movement. Windows program in C++. | |
 | **[PC Check](https://github.com/JxlienDEV/pc-check)** | PowerShell script that checks a Windows PC and writes an HTML report. | |
 | **[Disk Usage Finder](https://github.com/JxlienDEV/disk-usage-finder)** | Python command line tool that finds the largest folders and files. | |
 | **[Pixel Survivors](https://github.com/JxlienDEV/Pixel-Survivor)** | Zombie survival game that runs in the browser. | [Play it](https://jxliendev.github.io/Pixel-Survivor/) |
